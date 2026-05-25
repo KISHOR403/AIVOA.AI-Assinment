@@ -51,4 +51,4 @@ An exploratory manual testing session was conducted on the target website [Aivoa
 
 ## 6. Testing Recording
 Below is the screen recording of the automated exploratory testing session:
-![Aivoa Testing Recording](file:///C:/Users/User/.gemini/antigravity/brain/23c7c5fb-6722-4aae-a9ca-ae9d313e61a7/aivoa_testing_1779723976564.webp)
+![Aivoa Testing Recording](./media/aivoa_testing_1779723976564.webp)
